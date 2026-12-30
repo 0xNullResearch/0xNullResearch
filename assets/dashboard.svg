@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560" role="img" aria-labelledby="title desc">
   <title id="title">0xNull — Verified engineering snapshot</title>
-  <desc id="desc">Real public repository metrics, a public commit activity chart for 2026, and the defensive engineering workflow. Snapshot 2026-12-30 11:28 UTC.</desc>
+  <desc id="desc">Real public repository metrics, a public commit activity chart for 2026, and the defensive engineering workflow. Snapshot 2026-12-30 11:31 UTC.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#101e38" stroke-width="1"/>
@@ -23,11 +23,11 @@
 
   <text x="50" y="48" class="mono label">VERIFIED ENGINEERING SNAPSHOT</text>
   <text x="50" y="84" class="sans" fill="#f2f6fc" font-size="30" font-weight="700">Evidence, not vanity metrics.</text>
-  <text id="snapshot-timestamp" x="1450" y="49" text-anchor="end" class="mono label">2026-12-30 / 11:28 UTC</text>
+  <text id="snapshot-timestamp" x="1450" y="49" text-anchor="end" class="mono label">2026-12-30 / 11:31 UTC</text>
 
   <g>
     <rect x="50" y="108" width="325" height="116" rx="12" class="panel"/>
-    <text id="public-commit-total" x="72" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">58</text>
+    <text id="public-commit-total" x="72" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">60</text>
     <text x="72" y="192" class="mono label">PUBLIC COMMITS</text>
     <text id="public-repository-summary" x="72" y="213" class="sans body">across 3 public repositories</text>
   </g>
@@ -81,9 +81,9 @@
     <text x="480" y="435.67" class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">7</text>
     <text x="480" y="493" class="mono" fill="#b4c1d4" font-size="16" text-anchor="middle">OCT</text>
   </g>
-  <g class="commit-month" data-month="12" data-count="49">
-    <rect x="647.33" y="350.67" width="92" height="114.33" rx="4" fill="url(#bar)"/>
-    <text x="693.33" y="337.67" class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">49</text>
+  <g class="commit-month" data-month="12" data-count="51">
+    <rect x="647.33" y="346" width="92" height="119" rx="4" fill="url(#bar)"/>
+    <text x="693.33" y="333" class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">51</text>
     <text x="693.33" y="493" class="mono" fill="#b4c1d4" font-size="16" text-anchor="middle">DEC</text>
   </g>
   <!-- COMMIT_ACTIVITY_END -->
