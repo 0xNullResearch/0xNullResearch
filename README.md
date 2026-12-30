@@ -1,65 +1,56 @@
-![Katleta Research — Understand. Verify. Document.](assets/banner.svg)
+![0xNull — Junior Cybersecurity Researcher](assets/banner.svg)
 
-**Security research · Web security · Reverse engineering**
+## `whoami`
 
-## About
+I’m **0xNull**, a junior cybersecurity learner building a practical foundation in **application security, Linux, networking, and security-oriented Python**.
 
-Katleta Research is my personal space for security learning and research.
+I use authorized labs to turn theory into reproducible evidence: a clear scope, a minimal proof, a documented fix, and a retest. I’m learning in public without presenting course completion as production expertise.
 
-I study application security, reverse engineering, and penetration testing.
-My current learning focus is cryptography and advanced networking.
+## Current focus
 
-I aim to document security work with reproducible steps,
-clear scope, and practical remediation.
-
-## Toolkit
-
-![Python](https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=7EE787)
-![Bash](https://img.shields.io/badge/Bash-161B22?style=flat&logo=gnubash&logoColor=7EE787)
-![Git](https://img.shields.io/badge/Git-161B22?style=flat&logo=git&logoColor=7EE787)
-
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat&logo=linux&logoColor=7EE787)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-161B22?style=flat&logo=kalilinux&logoColor=7EE787)
-![Windows](https://img.shields.io/badge/Windows-161B22?style=flat)
-
-<!--
-Uncomment the Platforms section after replacing the placeholders
-with your actual profile URLs. Remove platforms you do not use.
-
-## Platforms
-
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-161B22?style=flat&logo=hackthebox&logoColor=7EE787)](HTB_PROFILE_URL)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-161B22?style=flat&logo=tryhackme&logoColor=7EE787)](THM_PROFILE_URL)
-[![LeetCode](https://img.shields.io/badge/LeetCode-161B22?style=flat&logo=leetcode&logoColor=7EE787)](LEETCODE_PROFILE_URL)
--->
-
-<!--
-Add this section when the repositories are public and documented.
-Replace the example names and descriptions with actual projects.
+| Building | Practicing | Exploring next |
+| :--- | :--- | :--- |
+| Linux and TCP/IP fundamentals | OWASP Top 10 in deliberately vulnerable labs | MITRE ATT&CK and Active Directory |
+| Python and Bash automation | HTTP security headers and cookie controls | Cryptography fundamentals |
+| Git, testing, and technical writing | Static and dynamic analysis in isolated environments | SOC and AppSec workflows |
 
 ## Selected work
 
-- [PROJECT_NAME](PROJECT_URL) — problem solved, approach, and outcome.
-- [PROJECT_NAME](PROJECT_URL) — problem solved, approach, and outcome.
-- [Credentials](https://github.com/KatletaLabs/infosec-credentials) — certifications and verification links.
--->
+### [Security Lab](https://github.com/KatletaLabs/security-lab)
+A growing collection of defensive tools and lab documentation. The first module audits HTTP security headers and cookie attributes with redirect validation, private-address protection, JSON output, and **13 passing unit tests**.
 
-## GitHub activity
+### [Digital Certificates](https://github.com/KatletaLabs/digital-certificates)
+A verifiable learning record with original documents, issuer links, credential types, dates, and SHA-256 checksums. Courses and certifications are deliberately labeled as different achievements.
 
-![GitHub activity for KatletaLabs](https://github-readme-stats.vercel.app/api?username=KatletaLabs&show_icons=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=7EE787&icon_color=7EE787&text_color=C9D1D9&border_radius=8)
+## Working method
+
+```text
+01 / Define authorization and scope
+02 / Build an isolated environment
+03 / Reproduce with synthetic data
+04 / Record evidence and limitations
+05 / Recommend the smallest effective fix
+06 / Retest, clean up, and document
+```
+
+## Toolbox
+
+![Python](https://img.shields.io/badge/Python-090d0b?style=flat&logo=python&logoColor=b7ef36)
+![Bash](https://img.shields.io/badge/Bash-090d0b?style=flat&logo=gnubash&logoColor=b7ef36)
+![Git](https://img.shields.io/badge/Git-090d0b?style=flat&logo=git&logoColor=b7ef36)
+![Linux](https://img.shields.io/badge/Linux-090d0b?style=flat&logo=linux&logoColor=b7ef36)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-090d0b?style=flat&logo=kalilinux&logoColor=b7ef36)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-090d0b?style=flat&logo=burpsuite&logoColor=b7ef36)
+
+## Ground rules
+
+- **Authorized targets only:** own systems, dedicated labs, and platforms with explicit rules.
+- **Evidence over claims:** observed facts, hypotheses, and limitations stay separate.
+- **No secrets in Git:** synthetic credentials, redacted reports, and scoped test accounts.
+- **Defense matters:** every exercise should end with remediation, retest, and cleanup.
 
 ## Contact
 
 [Telegram · @ovekekk](https://t.me/ovekekk)
 
-<!--
-Optional: add an email address intended for public contact.
-
-[Email](mailto:YOUR_PUBLIC_EMAIL)
-
-For encrypted communication, upload only your PUBLIC PGP key
-to keys/pgp-public.asc, then add the link and full fingerprint:
-
-[PGP public key](keys/pgp-public.asc)
-Fingerprint: FULL_PUBLIC_KEY_FINGERPRINT
--->
+<sub>0xNull // Understand. Verify. Document.</sub>
