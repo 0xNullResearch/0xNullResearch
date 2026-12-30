@@ -33,7 +33,7 @@
   </g>
   <g>
     <rect x="395" y="108" width="325" height="116" rx="12" class="panel"/>
-    <text x="417" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">27</text>
+    <text x="417" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">42</text>
     <text x="417" y="192" class="mono label">UNIT TESTS</text>
     <text x="417" y="213" class="sans body">offline and deterministic</text>
   </g>
