@@ -23,13 +23,13 @@
 
   <text x="50" y="48" class="mono label">VERIFIED ENGINEERING SNAPSHOT</text>
   <text x="50" y="84" class="sans" fill="#f2f6fc" font-size="30" font-weight="700">Evidence, not vanity metrics.</text>
-  <text x="1450" y="49" text-anchor="end" class="mono label">2026-12-30 / 08:27 UTC</text>
+  <text id="snapshot-timestamp" x="1450" y="49" text-anchor="end" class="mono label">2026-12-30 / 08:27 UTC</text>
 
   <g>
     <rect x="50" y="108" width="325" height="116" rx="12" class="panel"/>
-    <text x="72" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">45</text>
+    <text id="public-commit-total" x="72" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">45</text>
     <text x="72" y="192" class="mono label">PUBLIC COMMITS</text>
-    <text x="72" y="213" class="sans body">across 3 public repositories</text>
+    <text id="public-repository-summary" x="72" y="213" class="sans body">across 3 public repositories</text>
   </g>
   <g>
     <rect x="395" y="108" width="325" height="116" rx="12" class="panel"/>
@@ -51,7 +51,7 @@
   </g>
 
   <rect x="50" y="250" width="820" height="260" rx="12" class="panel"/>
-  <text x="74" y="286" class="mono label">PUBLIC COMMIT ACTIVITY / ACTIVE MONTHS 2026</text>
+  <text id="activity-title" x="74" y="286" class="mono label">PUBLIC COMMIT ACTIVITY / ACTIVE MONTHS 2026</text>
   <text x="74" y="309" class="sans" fill="#8b9bb5" font-size="14">Repository commit history; not a total GitHub contribution count.</text>
 
   <g stroke="#1c3153" stroke-width="1">
@@ -61,6 +61,7 @@
     <path d="M112 360H820" stroke-dasharray="4 7"/>
     <path d="M112 325H820" stroke-dasharray="4 7"/>
   </g>
+  <!-- COMMIT_AXIS_START -->
   <g class="mono" fill="#8b9bb5" font-size="13" text-anchor="end">
     <text x="98" y="470">0</text>
     <text x="98" y="435">12</text>
@@ -68,21 +69,24 @@
     <text x="98" y="365">36</text>
     <text x="98" y="330">48</text>
   </g>
-  <g>
+  <!-- COMMIT_AXIS_END -->
+  <!-- COMMIT_ACTIVITY_START -->
+  <g class="commit-month" data-month="3" data-count="2">
     <rect x="218" y="459" width="92" height="6" rx="4" fill="url(#bar)"/>
-    <rect x="426" y="445" width="92" height="20" rx="4" fill="url(#bar)"/>
-    <rect x="634" y="360" width="92" height="105" rx="4" fill="url(#bar)"/>
-    <g class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">
-      <text x="264" y="446">2</text>
-      <text x="472" y="432">7</text>
-      <text x="680" y="347">36</text>
-    </g>
-    <g class="mono" fill="#b4c1d4" font-size="16" text-anchor="middle">
-      <text x="264" y="493">MAR</text>
-      <text x="472" y="493">OCT</text>
-      <text x="680" y="493">DEC</text>
-    </g>
+    <text x="264" y="446" class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">2</text>
+    <text x="264" y="493" class="mono" fill="#b4c1d4" font-size="16" text-anchor="middle">MAR</text>
   </g>
+  <g class="commit-month" data-month="10" data-count="7">
+    <rect x="426" y="445" width="92" height="20" rx="4" fill="url(#bar)"/>
+    <text x="472" y="432" class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">7</text>
+    <text x="472" y="493" class="mono" fill="#b4c1d4" font-size="16" text-anchor="middle">OCT</text>
+  </g>
+  <g class="commit-month" data-month="12" data-count="36">
+    <rect x="634" y="360" width="92" height="105" rx="4" fill="url(#bar)"/>
+    <text x="680" y="347" class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">36</text>
+    <text x="680" y="493" class="mono" fill="#b4c1d4" font-size="16" text-anchor="middle">DEC</text>
+  </g>
+  <!-- COMMIT_ACTIVITY_END -->
 
   <rect x="900" y="250" width="550" height="260" rx="12" class="panel"/>
   <text x="924" y="286" class="mono label">DEFENSIVE ENGINEERING LOOP</text>
@@ -110,5 +114,5 @@
     <text x="978" y="486" fill="#8b9bb5" font-size="15">retest, cleanup, and documentation</text>
   </g>
 
-  <text x="50" y="540" class="mono" fill="#8b9bb5" font-size="13">SOURCE: PUBLIC REPOSITORY METADATA + LOCAL VERIFICATION · SELF-CONTAINED SVG · NO THIRD-PARTY STATS SERVICE</text>
+  <text x="50" y="540" class="mono" fill="#8b9bb5" font-size="13">SOURCE: PUBLIC GITHUB API + LOCAL VERIFICATION · SELF-CONTAINED SVG · NO THIRD-PARTY STATS SERVICE</text>
 </svg>

@@ -11,6 +11,8 @@
 
 ![Verified engineering metrics, public commit activity, and defensive workflow](assets/dashboard.svg)
 
+<sub>Public repository metrics are refreshed weekly through the official GitHub API. The scheduled workflow updates the SVG only when metrics change and uses no third-party statistics service.</sub>
+
 ## `whoami`
 
 I’m **0xNull**, an **Information Security Specialist** working across defensive operations, infrastructure, and security automation.
