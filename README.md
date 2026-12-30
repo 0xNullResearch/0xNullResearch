@@ -47,14 +47,14 @@ A learning record with original documents, issuer links, credential types, dates
 
 ## Toolbox
 
-![Kaspersky](https://img.shields.io/badge/KUMA_·_KATA_·_KES_·_KESL-090d0b?style=flat&logo=kaspersky&logoColor=b7ef36)
-![Active Directory](https://img.shields.io/badge/Active_Directory_·_GPO-090d0b?style=flat&logo=windows&logoColor=b7ef36)
-![Python](https://img.shields.io/badge/Python-090d0b?style=flat&logo=python&logoColor=b7ef36)
-![C#](https://img.shields.io/badge/C%23-090d0b?style=flat&logo=dotnet&logoColor=b7ef36)
-![PowerShell](https://img.shields.io/badge/PowerShell-090d0b?style=flat&logo=powershell&logoColor=b7ef36)
-![MySQL](https://img.shields.io/badge/MySQL-090d0b?style=flat&logo=mysql&logoColor=b7ef36)
-![Linux](https://img.shields.io/badge/Linux-090d0b?style=flat&logo=linux&logoColor=b7ef36)
-![Git](https://img.shields.io/badge/Git-090d0b?style=flat&logo=git&logoColor=b7ef36)
+![Kaspersky](https://img.shields.io/badge/KUMA_·_KATA_·_KES_·_KESL-050e20?style=flat&logo=kaspersky&logoColor=7fb3ff)
+![Active Directory](https://img.shields.io/badge/Active_Directory_·_GPO-050e20?style=flat&logo=windows&logoColor=7fb3ff)
+![Python](https://img.shields.io/badge/Python-050e20?style=flat&logo=python&logoColor=7fb3ff)
+![C#](https://img.shields.io/badge/C%23-050e20?style=flat&logo=dotnet&logoColor=7fb3ff)
+![PowerShell](https://img.shields.io/badge/PowerShell-050e20?style=flat&logo=powershell&logoColor=7fb3ff)
+![MySQL](https://img.shields.io/badge/MySQL-050e20?style=flat&logo=mysql&logoColor=7fb3ff)
+![Linux](https://img.shields.io/badge/Linux-050e20?style=flat&logo=linux&logoColor=7fb3ff)
+![Git](https://img.shields.io/badge/Git-050e20?style=flat&logo=git&logoColor=7fb3ff)
 
 ## Ground rules
 
