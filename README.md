@@ -61,6 +61,7 @@ python3 tools/http_headers_audit.py https://example.com --json
 
 Operational guidance for owned infrastructure and isolated labs, with explicit preflight, validation, limitations, and rollback. Each document separates executed checks from untested boundaries.
 
+[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-1267ed)](https://github.com/0xNullResearch/defensive-runbooks/releases/tag/v1.0.0)
 [![Documentation CI](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/documentation-ci.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/documentation-ci.yml)
 [![Lab Validation](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/lab-validation.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/lab-validation.yml)
 
