@@ -33,18 +33,19 @@ Topic tags describe hands-on background at different depths, not a claim of expe
 
 Reproducible AppSec tooling for explicitly authorized review. The first module audits HTTP security headers and cookie attributes without executing response content.
 
-[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-1267ed)](https://github.com/0xNullResearch/security-lab/releases/tag/v1.0.0)
+[![Version: 1.1.0](https://img.shields.io/badge/Version-1.1.0-1267ed)](https://github.com/0xNullResearch/security-lab/releases/tag/v1.1.0)
 [![CI](https://github.com/0xNullResearch/security-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/security-lab/actions/workflows/ci.yml)
-[![Tests: 13 passed](https://img.shields.io/badge/Tests-13_passed-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/tests/test_http_headers_audit.py)
-[![Coverage: 83% branch](https://img.shields.io/badge/Branch_coverage-83%25-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.0.0.md)
+[![Tests: 27 passed](https://img.shields.io/badge/Tests-27_passed-1267ed)](https://github.com/0xNullResearch/security-lab/tree/main/tests)
+[![Coverage: 87% branch](https://img.shields.io/badge/Branch_coverage-87%25-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.1.0.md)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-050e20?logo=python&logoColor=7fb3ff)](https://www.python.org/)
 [![Runtime: stdlib](https://img.shields.io/badge/Runtime-stdlib_only-050e20)](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py)
 
 | Artifact | What it demonstrates | Verification |
 | :--- | :--- | :--- |
-| [HTTP header audit](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py) | URL validation, DNS/IP policy, redirect revalidation, TLS verification, bounded responses, header and cookie analysis | **13 unit tests**, **83% branch coverage**, real HTTP smoke test |
-| [Offline test suite](https://github.com/0xNullResearch/security-lab/blob/main/tests/test_http_headers_audit.py) | Deterministic coverage through a local threading HTTP server; no external target required | Ruff lint and format checks passing |
-| [v1.0.0 release evidence](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.0.0.md) | Supported versions, controls, limitations, and a captured JSON report | Local verification evidence; no unverified matrix claims |
+| [HTTP header audit](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py) | URL validation, DNS/IP policy, redirect revalidation, TLS verification, bounded responses, header and cookie analysis | **27 unit tests**, **87% branch coverage**, real HTTP smoke test |
+| [Findings baselines](https://github.com/0xNullResearch/security-lab/blob/main/tools/findings_baseline.py) | Exact target binding, expiration, atomic writes, size limits, and new/resolved/changed/unchanged diffs | Regression tests for malformed, expired, oversized, and tampered baselines |
+| [Offline test suite](https://github.com/0xNullResearch/security-lab/tree/main/tests) | Deterministic coverage through a local threading HTTP server; no external target required | Python 3.11–3.13 CI matrix, Ruff, pip-audit, and Dependency Review passing |
+| [v1.1.0 release evidence](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.1.0.md) | Supported versions, controls, limitations, and a captured JSON report | Released from immutable merge commit `093b891` |
 | [Lab report template](https://github.com/0xNullResearch/security-lab/blob/main/docs/lab-report-template.md) | Scope, evidence, remediation, and retest documentation | Markdown review |
 | [Mobile research baseline](https://github.com/0xNullResearch/security-lab/blob/main/mobile/README.md) | Isolated Android research environment and data-handling checklist | Manual, version-dependent |
 
