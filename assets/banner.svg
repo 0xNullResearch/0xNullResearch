@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="420" viewBox="0 0 1500 420" role="img" aria-labelledby="title desc">
-  <title id="title">0xNull — Junior Cybersecurity Researcher</title>
-  <desc id="desc">Learning AppSec through authorized labs, reproducible evidence, and clear remediation.</desc>
+  <title id="title">0xNull — Information Security Specialist</title>
+  <desc id="desc">Defensive operations, infrastructure, automation, and authorized AppSec research.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#1a211d" stroke-width="1"/>
@@ -16,9 +16,9 @@
     <path d="M84 104l34 28-34 28" stroke-width="12"/>
     <path d="M139 160h45" stroke="#35d0d8" stroke-width="12"/>
   </g>
-  <text x="450" y="101" fill="#829188" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="20" letter-spacing="5">JUNIOR CYBERSECURITY / LEARNING IN PUBLIC</text>
+  <text x="450" y="101" fill="#829188" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="20" letter-spacing="4">INFORMATION SECURITY / DEFENSIVE OPERATIONS</text>
   <text x="440" y="229" fill="#edf5ef" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="112" font-weight="700" letter-spacing="-6">0x<tspan fill="#b7ef36">Null</tspan></text>
-  <text x="450" y="291" fill="#b4c0b7" font-family="Arial,Helvetica,sans-serif" font-size="25">AppSec · Web security · Linux · Security-oriented Python</text>
+  <text x="450" y="291" fill="#b4c0b7" font-family="Arial,Helvetica,sans-serif" font-size="25">Security operations · Infrastructure · Automation · AppSec</text>
   <rect x="450" y="329" width="682" height="2" fill="#2a352e"/>
-  <text x="450" y="368" fill="#35d0d8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="19" letter-spacing="2">SCOPE &gt; REPRODUCE &gt; DOCUMENT &gt; REMEDIATE</text>
+  <text x="450" y="368" fill="#35d0d8" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="19" letter-spacing="2">SCOPE &gt; INVESTIGATE &gt; DOCUMENT &gt; REMEDIATE</text>
 </svg>
