@@ -33,22 +33,22 @@ Topic tags describe hands-on background at different depths, not a claim of expe
 
 Reproducible AppSec tooling for explicitly authorized review. The first module audits HTTP security headers and cookie attributes without executing response content.
 
-[![Version: 1.2.0](https://img.shields.io/badge/Version-1.2.0-1267ed)](https://github.com/0xNullResearch/security-lab/releases/tag/v1.2.0)
+[![Version: 1.2.1](https://img.shields.io/badge/Version-1.2.1-1267ed)](https://github.com/0xNullResearch/security-lab/releases/tag/v1.2.1)
 [![CI](https://github.com/0xNullResearch/security-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/security-lab/actions/workflows/ci.yml)
 [![Code Scanning](https://github.com/0xNullResearch/security-lab/actions/workflows/code-scanning.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/security-lab/actions/workflows/code-scanning.yml)
-[![Tests: 42 passed](https://img.shields.io/badge/Tests-42_passed-1267ed)](https://github.com/0xNullResearch/security-lab/tree/main/tests)
-[![Coverage: 87% branch](https://img.shields.io/badge/Branch_coverage-87%25-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.2.0.md)
+[![Tests: 47 passed](https://img.shields.io/badge/Tests-47_passed-1267ed)](https://github.com/0xNullResearch/security-lab/tree/main/tests)
+[![Coverage: 88% branch](https://img.shields.io/badge/Branch_coverage-88%25-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.2.1.md)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-050e20?logo=python&logoColor=7fb3ff)](https://www.python.org/)
 [![Runtime: stdlib](https://img.shields.io/badge/Runtime-stdlib_only-050e20)](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py)
 
 | Artifact | What it demonstrates | Verification |
 | :--- | :--- | :--- |
-| [HTTP header audit](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py) | URL validation, DNS/IP policy, redirect revalidation, TLS verification, bounded responses, header and cookie analysis | **42-test repository suite**, **87% branch coverage**, real HTTP smoke test |
-| [SARIF + GitHub Action](https://github.com/0xNullResearch/security-lab/blob/main/action.yml) | SARIF 2.1.0, deterministic fingerprints, trusted-main upload, and preserved threshold exit codes | Main run `52740097713` passed; five synthetic Code Scanning alerts verified |
+| [HTTP header audit](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py) | URL validation, DNS/IP policy, redirect revalidation, TLS verification, bounded responses, header and cookie analysis | **47-test repository suite**, **88% branch coverage**, real HTTP smoke test |
+| [SARIF + GitHub Action](https://github.com/0xNullResearch/security-lab/blob/main/action.yml) | SARIF 2.1.0, deterministic fingerprints, trusted-main upload, and preserved threshold exit codes | Runs `52747638658` and `52747780392` passed; repeat upload retained five open alerts without fingerprint warnings |
 | [Loopback defensive demo](https://github.com/0xNullResearch/security-lab/blob/main/docs/local-demo.md) | Insecure and hardened routes, Nginx baseline, and real JSON/SARIF artifacts | Official OASIS schema validation; hardened route retains one informational observation |
 | [Findings baselines](https://github.com/0xNullResearch/security-lab/blob/main/tools/findings_baseline.py) | Exact target binding, expiration, atomic writes, size limits, and new/resolved/changed/unchanged diffs | Regression tests for malformed, expired, oversized, and tampered baselines |
 | [Offline test suite](https://github.com/0xNullResearch/security-lab/tree/main/tests) | Deterministic coverage through a local threading HTTP server; no external target required | Python 3.11–3.13 CI matrix, Ruff, pip-audit, and Dependency Review passing |
-| [v1.2.0 release evidence](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.2.0.md) | Supported versions, controls, limitations, and captured demo reports | Released from immutable merge commit `38ce912` |
+| [v1.2.1 release evidence](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.2.1.md) | Supported versions, controls, limitations, and captured demo reports | Released from immutable merge commit `70d52ee` |
 | [Lab report template](https://github.com/0xNullResearch/security-lab/blob/main/docs/lab-report-template.md) | Scope, evidence, remediation, and retest documentation | Markdown review |
 | [Mobile research baseline](https://github.com/0xNullResearch/security-lab/blob/main/mobile/README.md) | Isolated Android research environment and data-handling checklist | Manual, version-dependent |
 
