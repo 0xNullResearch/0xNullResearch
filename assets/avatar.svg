@@ -1,22 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
-  <title id="title">0xNull avatar</title>
-  <desc id="desc">Angular zero, terminal prompt, and 0xN monogram on a graphite technical grid.</desc>
+  <title id="title">0xNull — Cobalt Core</title>
+  <desc id="desc">Two interlocking cobalt security frames protect an ice-white core on a midnight navy field.</desc>
   <defs>
-    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
-      <path d="M64 0H0V64" fill="none" stroke="#1a211d" stroke-width="2"/>
-    </pattern>
+    <radialGradient id="background" cx="50%" cy="43%" r="72%">
+      <stop offset="0" stop-color="#0a1935"/>
+      <stop offset="0.62" stop-color="#050e20"/>
+      <stop offset="1" stop-color="#030814"/>
+    </radialGradient>
+    <linearGradient id="cobalt" x1="0" y1="0" x2="0.82" y2="1">
+      <stop offset="0" stop-color="#2382ff"/>
+      <stop offset="0.55" stop-color="#1267ed"/>
+      <stop offset="1" stop-color="#0d50c7"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e8eef6"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#000611" flood-opacity="0.42"/>
+    </filter>
   </defs>
-  <rect width="1024" height="1024" rx="160" fill="#090d0b"/>
-  <rect width="1024" height="1024" rx="160" fill="url(#grid)"/>
-  <rect x="24" y="24" width="976" height="976" rx="140" fill="none" stroke="#2a352e" stroke-width="4"/>
-  <path d="M64 132V64h68M892 64h68v68M64 892v68h68M960 892v68h-68" fill="none" stroke="#b7ef36" stroke-width="8"/>
-  <g transform="translate(282 174) scale(1.65)" fill="none" stroke="#b7ef36" stroke-width="18" stroke-linejoin="bevel">
-    <path d="M70 0h40l28 28v54M194 0h40l28 28v110l-28 28h-40M138 220H98l-28-28V82"/>
-    <path d="M70 220H30L2 192V82L30 54"/>
-    <path d="M84 104l34 28-34 28" stroke-width="12"/>
-    <path d="M139 160h45" stroke="#35d0d8" stroke-width="12"/>
+  <rect width="1024" height="1024" fill="url(#background)"/>
+  <g filter="url(#soft-shadow)">
+    <path d="M236 346 512 166v125L327 414v167l185 116v158L236 646Z" fill="url(#cobalt)"/>
+    <path d="m613 264 176 112v299L512 855V736l185-124V445L516 328Z" fill="url(#cobalt)"/>
+    <path d="M327 414 512 327l185 118v167L512 697 327 581Z" fill="#071126"/>
+    <path d="m384 482-57 30 57 30Zm256 0 57 30-57 30Z" fill="#91a0b5"/>
+    <path d="M512 377 618 445v134l-106 67-106-67V445Zm0 93-51 34v49l51 33 51-33v-49Z" fill="url(#ice)" fill-rule="evenodd"/>
+    <path d="M500 378h24v61l-12 8-12-8Zm0 205 12 8 12-8v62h-24Z" fill="#071126"/>
   </g>
-  <path d="M350 690h62M612 690h62" stroke="#b7ef36" stroke-width="8"/>
-  <text x="512" y="790" text-anchor="middle" fill="#b7ef36" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="112" font-weight="700">0xN</text>
-  <path d="M468 826h88l-44 38z" fill="none" stroke="#b7ef36" stroke-width="6"/>
 </svg>
