@@ -59,12 +59,16 @@ python3 tools/http_headers_audit.py https://example.com --json
 
 ### [Defensive Runbooks](https://github.com/0xNullResearch/defensive-runbooks)
 
-Operational guidance for owned infrastructure and isolated labs, with explicit preflight, validation, limitations, and rollback. Documents are labeled **source-reviewed** until execution evidence is available.
+Operational guidance for owned infrastructure and isolated labs, with explicit preflight, validation, limitations, and rollback. Each document separates executed checks from untested boundaries.
+
+[![Documentation CI](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/documentation-ci.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/documentation-ci.yml)
+[![Lab Validation](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/lab-validation.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/defensive-runbooks/actions/workflows/lab-validation.yml)
 
 | Artifact | Security boundary | Status |
 | :--- | :--- | :--- |
-| [VPS initial hardening](https://github.com/0xNullResearch/defensive-runbooks/blob/main/runbooks/vps-initial-hardening.md) | Key-only SSH, non-root administration, UFW, Fail2ban, unattended updates | Source-reviewed; disposable VPS test required |
-| [Traefik without Docker socket](https://github.com/0xNullResearch/defensive-runbooks/blob/main/runbooks/traefik-file-provider.md) | File provider, pinned images, dropped capabilities, read-only root filesystem, ACME staging | Configuration-reviewed; local and staging tests required |
+| [VPS initial hardening](https://github.com/0xNullResearch/defensive-runbooks/blob/main/runbooks/vps-initial-hardening.md) | Key-only SSH, non-root administration, UFW, Fail2ban, unattended updates | Ephemeral Ubuntu path passed, including negative logins and rollback; provider recovery untested |
+| [Traefik without Docker socket](https://github.com/0xNullResearch/defensive-runbooks/blob/main/runbooks/traefik-file-provider.md) | File provider, pinned images, dropped capabilities, read-only root filesystem, kernel `NoNewPrivs=1` | Local container path passed; ACME staging, DNS, renewal, and production untested |
+| [Lab validation evidence](https://github.com/0xNullResearch/defensive-runbooks/blob/main/docs/lab-validation.md) | Synthetic credentials, loopback-only routing, immutable runners, explicit evidence boundaries | Scoped run `52732560851` passed |
 | [Defensive web review](https://github.com/0xNullResearch/defensive-runbooks/blob/main/checklists/defensive-web-review.md) | Input, SSRF, sessions, authorization, files, browser controls, evidence | Scope-dependent checklist |
 
 ## Capabilities
