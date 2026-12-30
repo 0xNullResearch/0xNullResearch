@@ -31,14 +31,17 @@ Topic tags describe hands-on background at different depths, not a claim of expe
 
 Reproducible AppSec tooling for explicitly authorized review. The first module audits HTTP security headers and cookie attributes without executing response content.
 
+[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/CHANGELOG.md)
 [![Tests: 13 passed](https://img.shields.io/badge/Tests-13_passed-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/tests/test_http_headers_audit.py)
+[![Coverage: 83% branch](https://img.shields.io/badge/Branch_coverage-83%25-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.0.0.md)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-050e20?logo=python&logoColor=7fb3ff)](https://www.python.org/)
 [![Runtime: stdlib](https://img.shields.io/badge/Runtime-stdlib_only-050e20)](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py)
 
 | Artifact | What it demonstrates | Verification |
 | :--- | :--- | :--- |
-| [HTTP header audit](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py) | URL validation, DNS/IP policy, redirect revalidation, TLS verification, bounded responses, header and cookie analysis | **13 unit tests** plus a real HTTP smoke test |
+| [HTTP header audit](https://github.com/0xNullResearch/security-lab/blob/main/tools/http_headers_audit.py) | URL validation, DNS/IP policy, redirect revalidation, TLS verification, bounded responses, header and cookie analysis | **13 unit tests**, **83% branch coverage**, real HTTP smoke test |
 | [Offline test suite](https://github.com/0xNullResearch/security-lab/blob/main/tests/test_http_headers_audit.py) | Deterministic coverage through a local threading HTTP server; no external target required | Ruff lint and format checks passing |
+| [v1.0.0 release evidence](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.0.0.md) | Supported versions, controls, limitations, and a captured JSON report | Local verification evidence; no unverified matrix claims |
 | [Lab report template](https://github.com/0xNullResearch/security-lab/blob/main/docs/lab-report-template.md) | Scope, evidence, remediation, and retest documentation | Markdown review |
 | [Mobile research baseline](https://github.com/0xNullResearch/security-lab/blob/main/mobile/README.md) | Isolated Android research environment and data-handling checklist | Manual, version-dependent |
 
@@ -50,14 +53,24 @@ cd security-lab
 python3 tools/http_headers_audit.py https://example.com --json
 ```
 
+### [Defensive Runbooks](https://github.com/0xNullResearch/defensive-runbooks)
+
+Operational guidance for owned infrastructure and isolated labs, with explicit preflight, validation, limitations, and rollback. Documents are labeled **source-reviewed** until execution evidence is available.
+
+| Artifact | Security boundary | Status |
+| :--- | :--- | :--- |
+| [VPS initial hardening](https://github.com/0xNullResearch/defensive-runbooks/blob/main/runbooks/vps-initial-hardening.md) | Key-only SSH, non-root administration, UFW, Fail2ban, unattended updates | Source-reviewed; disposable VPS test required |
+| [Traefik without Docker socket](https://github.com/0xNullResearch/defensive-runbooks/blob/main/runbooks/traefik-file-provider.md) | File provider, pinned images, dropped capabilities, read-only root filesystem, ACME staging | Configuration-reviewed; local and staging tests required |
+| [Defensive web review](https://github.com/0xNullResearch/defensive-runbooks/blob/main/checklists/defensive-web-review.md) | Input, SSRF, sessions, authorization, files, browser controls, evidence | Scope-dependent checklist |
+
 ## Capabilities
 
 | Security engineering | Defensive operations | Research focus |
 | :--- | :--- | :--- |
 | Python 3.11+ · stdlib tooling | KUMA · KATA · KES · KESL | OWASP Top 10 · HTTP controls |
-| Pytest · Ruff · JSON reporting | Security-event investigation | Authentication and authorization review |
+| Pytest · Ruff · coverage · pip-audit | Security-event investigation | Authentication and authorization review |
 | PowerShell · C# · MySQL | Active Directory · GPO · VMs | Static and dynamic analysis in isolated labs |
-| Safe defaults · failure thresholds | Remediation support · documentation | Networking · cryptography · MITRE ATT&CK |
+| Safe defaults · failure thresholds | OpenSSH · UFW · Fail2ban · Traefik | Networking · cryptography · MITRE ATT&CK |
 
 ### Toolbox
 
