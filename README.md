@@ -31,7 +31,8 @@ Topic tags describe hands-on background at different depths, not a claim of expe
 
 Reproducible AppSec tooling for explicitly authorized review. The first module audits HTTP security headers and cookie attributes without executing response content.
 
-[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/CHANGELOG.md)
+[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-1267ed)](https://github.com/0xNullResearch/security-lab/releases/tag/v1.0.0)
+[![CI](https://github.com/0xNullResearch/security-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/0xNullResearch/security-lab/actions/workflows/ci.yml)
 [![Tests: 13 passed](https://img.shields.io/badge/Tests-13_passed-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/tests/test_http_headers_audit.py)
 [![Coverage: 83% branch](https://img.shields.io/badge/Branch_coverage-83%25-1267ed)](https://github.com/0xNullResearch/security-lab/blob/main/docs/releases/v1.0.0.md)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-050e20?logo=python&logoColor=7fb3ff)](https://www.python.org/)

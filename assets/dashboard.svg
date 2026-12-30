@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="560" viewBox="0 0 1500 560" role="img" aria-labelledby="title desc">
   <title id="title">0xNull — Verified engineering snapshot</title>
-  <desc id="desc">Real public repository metrics, a public commit activity chart for 2026, and the defensive engineering workflow. Snapshot 2026-12-30 07:56 UTC.</desc>
+  <desc id="desc">Real public repository metrics, a public commit activity chart for 2026, and the defensive engineering workflow. Snapshot 2026-12-30 08:27 UTC.</desc>
   <defs>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#101e38" stroke-width="1"/>
@@ -23,11 +23,11 @@
 
   <text x="50" y="48" class="mono label">VERIFIED ENGINEERING SNAPSHOT</text>
   <text x="50" y="84" class="sans" fill="#f2f6fc" font-size="30" font-weight="700">Evidence, not vanity metrics.</text>
-  <text x="1450" y="49" text-anchor="end" class="mono label">2026-12-30 / 07:56 UTC</text>
+  <text x="1450" y="49" text-anchor="end" class="mono label">2026-12-30 / 08:27 UTC</text>
 
   <g>
     <rect x="50" y="108" width="325" height="116" rx="12" class="panel"/>
-    <text x="72" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">43</text>
+    <text x="72" y="165" class="mono" fill="#2382ff" font-size="44" font-weight="700">45</text>
     <text x="72" y="192" class="mono label">PUBLIC COMMITS</text>
     <text x="72" y="213" class="sans body">across 3 public repositories</text>
   </g>
@@ -71,11 +71,11 @@
   <g>
     <rect x="218" y="459" width="92" height="6" rx="4" fill="url(#bar)"/>
     <rect x="426" y="445" width="92" height="20" rx="4" fill="url(#bar)"/>
-    <rect x="634" y="366" width="92" height="99" rx="4" fill="url(#bar)"/>
+    <rect x="634" y="360" width="92" height="105" rx="4" fill="url(#bar)"/>
     <g class="mono" fill="#f2f6fc" font-size="20" font-weight="700" text-anchor="middle">
       <text x="264" y="446">2</text>
       <text x="472" y="432">7</text>
-      <text x="680" y="353">34</text>
+      <text x="680" y="347">36</text>
     </g>
     <g class="mono" fill="#b4c1d4" font-size="16" text-anchor="middle">
       <text x="264" y="493">MAR</text>
