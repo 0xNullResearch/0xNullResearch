@@ -9,7 +9,7 @@
 
 ## Engineering evidence
 
-![Verified engineering metrics, public commit activity, and defensive workflow](assets/dashboard.svg)
+![Verified engineering metrics, public commit activity, and defensive workflow](assets/dashboard.svg?v=20261230113200)
 
 <sub>Public repository metrics are refreshed weekly through the official GitHub API. The scheduled workflow updates the SVG only when metrics change and uses no third-party statistics service.</sub>
 

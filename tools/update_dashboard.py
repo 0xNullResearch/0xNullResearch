@@ -21,6 +21,7 @@ from urllib.request import Request, urlopen
 API_ROOT = "https://api.github.com"
 OWNER = "0xNullResearch"
 DASHBOARD_PATH = Path(__file__).resolve().parent.parent / "assets" / "dashboard.svg"
+README_PATH = Path(__file__).resolve().parent.parent / "README.md"
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 MAX_PAGES = 20
 MAX_RETRIES = 3
@@ -234,9 +235,23 @@ def refresh_svg(svg: str, metrics: Metrics, now: datetime, pending_commit: bool)
     return updated, True
 
 
+def refresh_dashboard_reference(readme: str, now: datetime) -> str:
+    """Version the dashboard URL so GitHub's image cache cannot pin stale metrics."""
+    cache_key = now.strftime("%Y%m%d%H%M%S")
+    updated, count = re.subn(
+        r"assets/dashboard\.svg\?v=\d{14}",
+        f"assets/dashboard.svg?v={cache_key}",
+        readme,
+    )
+    if count != 1:
+        raise DashboardError("README dashboard cache key is missing or ambiguous")
+    return updated
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dashboard", type=Path, default=DASHBOARD_PATH)
+    parser.add_argument("--readme", type=Path, default=README_PATH)
     parser.add_argument("--year", type=int, default=datetime.now(timezone.utc).year)
     parser.add_argument("--no-commit-offset", action="store_true", help="Do not predict the workflow update commit")
     parser.add_argument("--check", action="store_true", help="Fail when metrics differ; never write the SVG")
@@ -244,10 +259,11 @@ def main(argv: list[str] | None = None) -> int:
     try:
         metrics = collect_metrics(OWNER, args.year, os.environ.get("GITHUB_TOKEN"))
         svg = args.dashboard.read_text(encoding="utf-8")
+        now = datetime.now(timezone.utc)
         updated, changed = refresh_svg(
             svg,
             metrics,
-            datetime.now(timezone.utc),
+            now,
             pending_commit=not args.no_commit_offset and not args.check,
         )
         if args.check:
@@ -257,7 +273,9 @@ def main(argv: list[str] | None = None) -> int:
             print("Dashboard metrics are current")
             return 0
         if changed:
+            readme = refresh_dashboard_reference(args.readme.read_text(encoding="utf-8"), now)
             args.dashboard.write_text(updated, encoding="utf-8")
+            args.readme.write_text(readme, encoding="utf-8")
             print(f"Dashboard updated: {metrics.total_commits} API commits; pending commit offset={not args.no_commit_offset}")
         else:
             print("Dashboard already current; no commit required")

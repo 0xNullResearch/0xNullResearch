@@ -10,6 +10,7 @@ from update_dashboard import (
     Metrics,
     collect_metrics,
     displayed_metrics,
+    refresh_dashboard_reference,
     refresh_svg,
     render_axis,
     render_bars,
@@ -77,6 +78,22 @@ class DashboardRenderingTests(unittest.TestCase):
     def test_missing_marker_fails_closed(self) -> None:
         with self.assertRaises(DashboardError):
             refresh_svg("<svg />", self.metrics, NOW, pending_commit=False)
+
+    def test_dashboard_cache_key_is_refreshed(self) -> None:
+        readme = "![Metrics](assets/dashboard.svg?v=20260101000000)"
+
+        updated = refresh_dashboard_reference(readme, NOW)
+
+        self.assertEqual(updated, "![Metrics](assets/dashboard.svg?v=20261230084000)")
+
+    def test_missing_or_duplicate_cache_key_fails_closed(self) -> None:
+        with self.assertRaises(DashboardError):
+            refresh_dashboard_reference("![Metrics](assets/dashboard.svg)", NOW)
+        with self.assertRaises(DashboardError):
+            refresh_dashboard_reference(
+                "assets/dashboard.svg?v=20260101000000 assets/dashboard.svg?v=20260101000001",
+                NOW,
+            )
 
 
 class DashboardApiTests(unittest.TestCase):
